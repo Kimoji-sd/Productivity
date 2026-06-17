@@ -1,0 +1,64 @@
+{
+  "run_at": "2026-06-17T17:49:40",
+  "base_url": "http://127.0.0.1:8000",
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "total_elapsed_sec": 92.3,
+  "results": [
+    {
+      "id": "1-02",
+      "phase": "1-create",
+      "label": "捕获收件箱 / inbox_item",
+      "passed": true,
+      "elapsed_sec": 19.655182700007572,
+      "updated_modules": [
+        "inbox"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经帮你把这三件事丢进收件箱了：\n1. 给房东发微信问维修进度\n2. 研究一下明年考 PMP 值不值\n3. 周末想买一台空气炸锅\n\n先安心放着，大脑用来思考而不是记事。等你有空或者做 Weekly Review 的时候，我们再一起对它们进行分类（是下一步行动、暂存想法，还是直接放弃）。现在不用管它们！",
+      "reason": "OK"
+    },
+    {
+      "id": "1-09",
+      "phase": "1-create",
+      "label": "任务·等待他人 / task",
+      "passed": true,
+      "elapsed_sec": 21.317314799991436,
+      "updated_modules": [
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经帮你记录到“等待他人”的任务列表中了（等待小王发送销售数据 Excel -> 制作月报图表）。这样它就不会和你的日常执行任务混在一起，等数据到了再推进即可。",
+      "reason": "OK"
+    },
+    {
+      "id": "1-24",
+      "phase": "1-create",
+      "label": "暂存想法 / someday_idea",
+      "passed": true,
+      "elapsed_sec": 16.56255719999899,
+      "updated_modules": [
+        "someday"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经把这三个想法安全地存入「暂存想法」库了：\n1. 学潜水\n2. 写一本效率小册子\n3. 和朋友合伙开咖啡馆\n\n现在不用给它们任何压力，等以后精力充裕或者想推进的时候随时告诉我，我们可以把它们转化为具体的项目或目标。",
+      "reason": "OK"
+    },
+    {
+      "id": "3-02",
+      "phase": "3-composite",
+      "label": "收件箱分流",
+      "passed": true,
+      "elapsed_sec": 34.74764979998872,
+      "updated_modules": [
+        "inbox",
+        "someday",
+        "tasks"
+      ],
+      "pending_deletes": 3,
+      "reply_preview": "已经帮你把收件箱分流完毕：\n\n1. **问房东维修** 👉 已转为「等待他人」任务，明确等待房东回复，不占用你的主动跟进精力。\n2. **考 PMP** 👉 已移入「暂存想法 (Someday)」，作为未来可能的机会，现在不承诺、不拆解。\n3. **空气炸锅** 👉 已移入「暂存想法」，作为周末购物的灵感备选，不需要立",
+      "reason": "OK"
+    }
+  ]
+}

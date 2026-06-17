@@ -1,0 +1,549 @@
+{
+  "run_at": "2026-06-17T17:25:40",
+  "base_url": "http://127.0.0.1:8000",
+  "total": 43,
+  "passed": 31,
+  "failed": 12,
+  "total_elapsed_sec": 931.1,
+  "results": [
+    {
+      "id": "1-01",
+      "phase": "1-create",
+      "label": "个人设置 / memory",
+      "passed": true,
+      "elapsed_sec": 50.33719779999228,
+      "updated_modules": [
+        "memory"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经为你记录并更新了个人设置。\n\n我注意到了一个关键洞察：你的**精力高峰（20:00-23:00）** 正好在**下班之后**。这意味着：\n1. **白天（09:00-18:00）**：适合处理公司事务、会议、沟通和中等精力的常规任务。\n2. **晚上（20:00-23:00）**：这是你的黄金时间，应该用来推进你的",
+      "reason": "OK"
+    },
+    {
+      "id": "1-02",
+      "phase": "1-create",
+      "label": "捕获收件箱 / inbox_item",
+      "passed": false,
+      "elapsed_sec": 1.6121930000081193,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "",
+      "reason": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+    },
+    {
+      "id": "1-03",
+      "phase": "1-create",
+      "label": "目标·活跃 / goal",
+      "passed": true,
+      "elapsed_sec": 27.980919800000265,
+      "updated_modules": [],
+      "pending_deletes": 1,
+      "reply_preview": "我检查了你的系统，发现「年底前把体脂降到 18%」这个目标其实已经在你的活跃目标列表中了（而且之前不小心记录了两次）。我帮你清理掉重复的记录，保留一个作为核心目标。这个目标对你的自信和体检指标确实非常重要！\n\n接下来，我们需要为它匹配具体的项目（比如你已经在进行的「三个月饮食与训练计划」）和可执行的习惯。需要我现在帮你",
+      "reason": "OK"
+    },
+    {
+      "id": "1-04",
+      "phase": "1-create",
+      "label": "目标·暂缓 / goal",
+      "passed": true,
+      "elapsed_sec": 23.60804599999392,
+      "updated_modules": [
+        "goals"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "没问题，已经把「学西班牙语到能日常对话」移到暂缓目标（Someday）里了。现在不承诺、不拆项目，让它安静地待在停车场。这非常符合你当前的「倦怠恢复模式」——把精力收回到最核心的 AI App 和身体恢复上，主动削减目标以减轻心理负担。",
+      "reason": "OK"
+    },
+    {
+      "id": "1-05",
+      "phase": "1-create",
+      "label": "项目·进行中 / project",
+      "passed": true,
+      "elapsed_sec": 32.126648899997235,
+      "updated_modules": [
+        "projects",
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "我注意到系统中已经存在「三个月饮食与训练计划」这个项目，我直接将它与你的「降体脂」目标对齐，并为你添加了下一步行动：「列出本周三餐模板」。\n\n根据你的精力习惯，今晚 20:00 之后是你精力最好的时段，非常适合做这种规划类的任务。记得把手机放客厅物理隔离，花 10 分钟先把大致的三餐框架列出来，不用追求完美（B-tie",
+      "reason": "OK"
+    },
+    {
+      "id": "1-06",
+      "phase": "1-create",
+      "label": "项目·等待中 / project",
+      "passed": true,
+      "elapsed_sec": 28.04735600001004,
+      "updated_modules": [
+        "projects"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "我发现你的等待列表中已经有「居家办公申请批复」这个项目了。为了避免重复，我直接帮你更新了现有项目的备注，写明在等 HR 邮件，并把跟进日期设定为 2026-06-23。到时候记得检查邮箱！",
+      "reason": "OK"
+    },
+    {
+      "id": "1-07",
+      "phase": "1-create",
+      "label": "任务·下一步 / task",
+      "passed": true,
+      "elapsed_sec": 26.220112900002277,
+      "updated_modules": [
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经为「三个月饮食与训练计划」添加了三条具体的下一步行动。为了避免拖延，我把它们都转化为了『今天就能做的第一个物理动作』：\n\n1. **买厨房秤** ➡️ 打开购物App搜索并下单厨房秤（选精准到1g、带去皮功能的款式）\n2. **预约体测** ➡️ 微信联系教练或打开健身房App，预约本周的体测时间\n3. **整理装",
+      "reason": "OK"
+    },
+    {
+      "id": "1-08",
+      "phase": "1-create",
+      "label": "任务·本周 / task",
+      "passed": true,
+      "elapsed_sec": 20.211305599994375,
+      "updated_modules": [
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经把这三件事放进本周任务了。Q2 复盘初稿标记为 must_ship（最高优先级），洗牙和还书作为常规任务跟进。建议把复盘的初稿拆解成几个 20 分钟能搞定的小块，先达到及格线，避免因为追求完美而拖延。",
+      "reason": "OK"
+    },
+    {
+      "id": "1-09",
+      "phase": "1-create",
+      "label": "任务·等待他人 / task",
+      "passed": false,
+      "elapsed_sec": 14.940426200002548,
+      "updated_modules": [
+        "commitments"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经帮你记录在“等待他人”的事项中了：等待小王发送销售数据 Excel。等收到数据后随时告诉我，我们继续推进月报图表的制作。",
+      "reason": "缺少预期模块 ['tasks']，实际 ['commitments']"
+    },
+    {
+      "id": "1-10",
+      "phase": "1-create",
+      "label": "习惯 / habit",
+      "passed": true,
+      "elapsed_sec": 34.56935149998753,
+      "updated_modules": [
+        "habits"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "这两个习惯是精力管理和边界保护的核心。结合你之前的经验，我为你设计了防失败的触发条件和最小版本：\n\n### ① 工作日健身 (19:00–20:00)\n- **触发条件**：吃完晚饭**立刻换上运动服**（用物理动作触发，绝不坐在沙发上犹豫）。\n- **最小版本**：15 分钟拉伸（只要换上衣服动了 15 分钟，今天就",
+      "reason": "OK"
+    },
+    {
+      "id": "1-11",
+      "phase": "1-create",
+      "label": "习惯打卡 / habit_log",
+      "passed": true,
+      "elapsed_sec": 29.818427199992584,
+      "updated_modules": [
+        "habits"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "太棒了！今天完成了健身和关屏幕两个习惯，已经帮你记录好 2026-06-16 的打卡。保持这个节奏，特别是守住 23:30 关屏幕这个硬边界，对当前的倦怠恢复非常重要。明天继续！",
+      "reason": "OK"
+    },
+    {
+      "id": "1-12",
+      "phase": "1-create",
+      "label": "习惯摩擦 / habit_friction",
+      "passed": true,
+      "elapsed_sec": 32.3053707999934,
+      "updated_modules": [
+        "habits"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经帮你把这次健身失败的摩擦和对策记录到习惯摩擦库中了。\n\n加班到 9 点半精力耗尽，直接躺平是非常正常的生理反应，这不是意志力的问题，而是能量管理的问题。你调整的策略非常棒：把时间提前到 18:30，并设定 10 分钟的最小版本，这完美契合了「降低启动阻力」的原则。\n\n记住我们的核心法则：**错过一次是意外，错过两次",
+      "reason": "OK"
+    },
+    {
+      "id": "1-13",
+      "phase": "1-create",
+      "label": "规划·每日 / daily_plan",
+      "passed": true,
+      "elapsed_sec": 45.099288099998375,
+      "updated_modules": [
+        "planning"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "日计划已为你安排好。不过我注意到一个小冲突：你目前处于**倦怠恢复模式**，本周的策略是「健身降级为 10 分钟最小版本」。如果你今天强行健身 1 小时，可能会透支精力，影响晚上的恢复和明天的状态。建议今天依然保持 10-15 分钟的极简健身，把省下的精力留给复盘和休息。\n\n### 📅 今日计划\n- **🎯 必赢**：",
+      "reason": "OK"
+    },
+    {
+      "id": "1-14",
+      "phase": "1-create",
+      "label": "规划·每周 / weekly_plan",
+      "passed": true,
+      "elapsed_sec": 30.750929300003918,
+      "updated_modules": [
+        "planning"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已为你制定并记录本周（6月16日起）的周计划。\n\n结合你当前的【倦怠恢复模式】，本周的执行建议如下：\n1. **Q2 复盘**：设定“及格线”标准，完成比完美更重要，避免陷入细节内耗。\n2. **健身 4 次**：请严格执行“最小版本”（10分钟弹力带或15分钟拉伸），只要饭后换衣服触发了就算成功，保持习惯不断裂即可。",
+      "reason": "OK"
+    },
+    {
+      "id": "1-15",
+      "phase": "1-create",
+      "label": "规划·专注块 / focus_block",
+      "passed": true,
+      "elapsed_sec": 41.859294499998214,
+      "updated_modules": [
+        "planning"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经为你安排好了！结合你晚上 20:00-21:30 精力最好的特点，把复盘这种需要深度思考的任务放在这个时段非常合理，而且‘结束后散步10分钟’是一个极好的恢复设计，能帮你有效切换状态，避免大脑过载。\n\n⚠️ **小提醒**：今天是周三（6月17日），本周的周二（6月16日）已经过去了。我已经把周四（6月18日）的专",
+      "reason": "OK"
+    },
+    {
+      "id": "1-16",
+      "phase": "1-create",
+      "label": "回顾·每周 / weekly_review",
+      "passed": true,
+      "elapsed_sec": 23.54309770000691,
+      "updated_modules": [
+        "reviews"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "本周回顾已为你起草并保存（周期：2026-06-16 起），核心内容如下：\n\n🏆 **本周赢点**：复盘框架搭好了（初稿已完成，执行力很棒！）\n🚧 **卡住的事项**：居家办公审批（已在等待列表中跟踪，无需过度消耗心力）\n🛑 **要放弃的**：追完美排版（非常关键的觉察！B级任务只需“及格”，完成大于完美）\n🎯 **下",
+      "reason": "OK"
+    },
+    {
+      "id": "1-17",
+      "phase": "1-create",
+      "label": "回顾·每月 / monthly_review",
+      "passed": true,
+      "elapsed_sec": 24.38885640000808,
+      "updated_modules": [
+        "reviews"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经为你记录了 6 月份的月度回顾。你的复盘非常精准！'一加班就跳过运动'是典型的习惯断裂点，而你提出的'加班日最小健身版本'完美契合了防失败设计（这也和你之前设定的'加班日只做10分钟最小版'策略一致）。下个月我们就用这个最小版本来守住习惯底线，绝不连续错过两次！",
+      "reason": "OK"
+    },
+    {
+      "id": "1-18",
+      "phase": "1-create",
+      "label": "承诺·对他人 / commitment",
+      "passed": true,
+      "elapsed_sec": 16.216585100002703,
+      "updated_modules": [
+        "commitments"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "这个承诺你之前已经记录过了，我帮你补充了具体的截止日期（2026-06-20）和承诺对象（产品经理）。它现在安稳地躺在你的待完成承诺列表里，周五前记得发给她哦！",
+      "reason": "OK"
+    },
+    {
+      "id": "1-19",
+      "phase": "1-create",
+      "label": "承诺·已委托 / commitment",
+      "passed": true,
+      "elapsed_sec": 29.03474040000583,
+      "updated_modules": [
+        "commitments",
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "系统中已经有这条委托记录啦！我帮你把检查日期明确更新为明天（2026-06-18，周三）。明天记得找小李同步进度。",
+      "reason": "OK"
+    },
+    {
+      "id": "1-20",
+      "phase": "1-create",
+      "label": "专注·深度工作 / focus_session",
+      "passed": true,
+      "elapsed_sec": 20.862090700000408,
+      "updated_modules": [
+        "focus"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "太棒了！75 分钟的高质量专注是非常了不起的产出，而且你实打实地拿下了‘用户增长章节’这个硬骨头，这说明你的精力分配和任务拆解非常有效。我已经为你记录了这次深度工作会话。\n\n根据精力管理原则，经过 75 分钟的高强度脑力消耗，你的大脑现在需要真正的恢复。建议接下来安排 15-20 分钟的‘恢复区块’：离开屏幕，站起来走",
+      "reason": "OK"
+    },
+    {
+      "id": "1-21",
+      "phase": "1-create",
+      "label": "专注·干扰 / distraction",
+      "passed": true,
+      "elapsed_sec": 24.91418400000839,
+      "updated_modules": [
+        "focus",
+        "memory"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经帮你记下来了。我把这个干扰模式和对策记录到了干扰日志中，并作为一条核心专注规则（物理隔离手机）保存到了你的系统记忆里。下次进入复盘或深度工作前，记得直接把手机扔到客厅，不依赖意志力去抵抗红点！",
+      "reason": "OK"
+    },
+    {
+      "id": "1-22",
+      "phase": "1-create",
+      "label": "日常程序·早晨 / routine",
+      "passed": true,
+      "elapsed_sec": 32.870837599999504,
+      "updated_modules": [
+        "routines"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "为你设计了专属的早晨启动程序。结合了你之前设定的‘手机物理隔离’和‘2分钟微步触发’原则，确保启动阻力最小：\n\n1. **喝水与物理隔离**：起床先喝一大杯水唤醒身体，同时**把手机留在客厅**，不带进工作区，切断微信红点等视觉干扰。\n2. **看今日计划**：打开系统，快速扫视今天的整体安排，让大脑对全天有掌控感。\n",
+      "reason": "OK"
+    },
+    {
+      "id": "1-23",
+      "phase": "1-create",
+      "label": "日常程序·关机 / routine",
+      "passed": true,
+      "elapsed_sec": 27.024972300001536,
+      "updated_modules": [
+        "routines"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经为你创建了专属的【下班关机仪式】。这5个步骤形成了一个完整的'认知闭合'链条：从处理外部信息（邮件），到规划未来（Top3），再到清理环境（收件箱），接着卸载大脑内存（牵挂事项），最后物理切断（关电脑）。\n\n建议把这个清单贴在显示器边缘或设为桌面壁纸。当你完成第5步'关电脑'时，可以配合你之前设定的'换衣服或洗脸'",
+      "reason": "OK"
+    },
+    {
+      "id": "1-24",
+      "phase": "1-create",
+      "label": "暂存想法 / someday_idea",
+      "passed": false,
+      "elapsed_sec": 16.916251199989347,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "已经把这三个想法存入你的「未来想法库 (Someday/Ideas)」中了。它们现在安全地停泊在那里，不会干扰你当前的专注和精力，等以后有契机或余力时随时可以拿出来孵化。\n\n（数据写入失败：someday_idea create 缺少必填字段: content，请重试或换个说法）",
+      "reason": "回复含失败标记: 数据写入失败"
+    },
+    {
+      "id": "2-01",
+      "phase": "2-update",
+      "label": "目标升级",
+      "passed": true,
+      "elapsed_sec": 31.029537599999458,
+      "updated_modules": [
+        "goals"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已帮你把「学西班牙语到能日常对话」设为活跃目标，并记录了「先完成 30 天 Duolingo 打卡」的里程碑。\n\n⚠️ **教练提醒**：你目前仍处于**倦怠恢复模式**，之前的明确设定是「暂停西班牙语」以保护精力和睡眠。现在重新激活它，可能会打破你刚建立的减负边界，导致过载。\n\n如果你只是不想忘记这个想法，建议先把它",
+      "reason": "OK"
+    },
+    {
+      "id": "2-02",
+      "phase": "2-update",
+      "label": "项目状态流转",
+      "passed": true,
+      "elapsed_sec": 24.057314600009704,
+      "updated_modules": [
+        "projects",
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "太好了，居家办公申请有进展了！我已经把「居家办公申请批复」移回进行中项目，并为你添加了下一步行动「周五前补交书面申请」（截止日期设为本周五 6月19日）。祝你顺利拿到正式批复！",
+      "reason": "OK"
+    },
+    {
+      "id": "2-03",
+      "phase": "2-update",
+      "label": "任务完成",
+      "passed": true,
+      "elapsed_sec": 16.936421100006555,
+      "updated_modules": [
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经帮你把「完成 Q2 复盘初稿」标记为完成并移入已完成列表。干得不错，搞定了一个重要任务。接下来需要看看本周还有什么其他重点，还是准备进入下一个专注区块？",
+      "reason": "OK"
+    },
+    {
+      "id": "2-04",
+      "phase": "2-update",
+      "label": "任务解阻塞",
+      "passed": true,
+      "elapsed_sec": 19.762147499990533,
+      "updated_modules": [
+        "commitments",
+        "tasks"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "好的，已经帮你把「等待小王发送销售数据」标记为完成，并在下一步行动中添加了新任务「用销售数据做月报图表」。随时可以开始制作图表了！",
+      "reason": "OK"
+    },
+    {
+      "id": "2-05",
+      "phase": "2-update",
+      "label": "习惯调整",
+      "passed": true,
+      "elapsed_sec": 18.276794899997185,
+      "updated_modules": [
+        "habits"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经把「工作日健身」的触发条件更新为「吃完晚饭立刻换衣服」，最小版本更新为「10 分钟弹力带」。用具体的物理动作作为触发器，能大幅降低启动时的意志力消耗，保持习惯的连续性。",
+      "reason": "OK"
+    },
+    {
+      "id": "2-06",
+      "phase": "2-update",
+      "label": "日计划完成",
+      "passed": true,
+      "elapsed_sec": 6.550270799998543,
+      "updated_modules": [
+        "planning"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "太棒了！恭喜你完成了今天的必赢任务（Q2 复盘初稿）。我已经把今天的日计划标记为已完成。好好享受晚上的高精力时段，或者按照倦怠恢复模式的建议，早点休息！",
+      "reason": "OK"
+    },
+    {
+      "id": "2-07",
+      "phase": "2-update",
+      "label": "承诺完成",
+      "passed": true,
+      "elapsed_sec": 10.041242100007366,
+      "updated_modules": [
+        "commitments"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "已经把「把用户调研结论发给产品经理」的承诺状态更新为 fulfilled（已完成）。干得漂亮，又清理掉一个待办承诺！",
+      "reason": "OK"
+    },
+    {
+      "id": "3-01",
+      "phase": "3-composite",
+      "label": "低能量减负",
+      "passed": true,
+      "elapsed_sec": 39.940556599991396,
+      "updated_modules": [
+        "planning"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "今天能量低又开了一下午会，主动要求减负是非常正确的决定。在倦怠恢复模式下，保护精力比推进进度更重要。\n\n我已经帮你更新了今日计划：\n1. **今日必赢**：更新为「23:30准时关屏幕」。这是你倦怠恢复期的最高优先级，今晚绝不熬夜。\n2. **任务清理**：当前你的「本周任务」列表已经是空的，没有需要额外挪动的任务。Q",
+      "reason": "OK"
+    },
+    {
+      "id": "3-02",
+      "phase": "3-composite",
+      "label": "收件箱分流",
+      "passed": false,
+      "elapsed_sec": 40.25713040000119,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "已帮你完成收件箱分流，给大脑减负：\n1. **问房东维修**：已转为「等待中」任务。球在房东那边，你只需等回复，不用一直惦记。\n2. **考 PMP**：已放入「暂存想法 (Someday)」。现在处于倦怠恢复期，这种长线且非紧急的想法先封存，不占用当前精力。\n3. **空气炸锅**：目前不需要具体行动，已一并归档到「",
+      "reason": "回复含失败标记: 数据写入失败"
+    },
+    {
+      "id": "3-03",
+      "phase": "3-composite",
+      "label": "仪表盘 must_ship",
+      "passed": false,
+      "elapsed_sec": 1.0374363000009907,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "4-01",
+      "phase": "4-scenario",
+      "label": "注意力/ADHD",
+      "passed": false,
+      "elapsed_sec": 0.3467765999957919,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "4-02",
+      "phase": "4-scenario",
+      "label": "倦怠",
+      "passed": false,
+      "elapsed_sec": 0.3660704999929294,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "4-03",
+      "phase": "4-scenario",
+      "label": "习惯场景",
+      "passed": false,
+      "elapsed_sec": 0.37820819999615196,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "4-04",
+      "phase": "4-scenario",
+      "label": "远程办公",
+      "passed": true,
+      "elapsed_sec": 64.48807219999435,
+      "updated_modules": [
+        "planning",
+        "routines"
+      ],
+      "pending_deletes": 0,
+      "reply_preview": "远程办公最大的陷阱就是“没有物理边界，工作就会无限膨胀”。你之前总结的“空间隔离、视觉隔离、状态切换”非常精准，我们今天就把它们固化到今日计划和关机程序中。\n\n【今日计划调整】\n除了保留 23:30 关屏幕这个倦怠恢复期的最高优先级，我把 18:00 的“下班关机程序”也加入了今日的必赢目标。白天处理常规任务，18:0",
+      "reason": "OK"
+    },
+    {
+      "id": "4-05",
+      "phase": "4-scenario",
+      "label": "内疚",
+      "passed": false,
+      "elapsed_sec": 0.42328630000702105,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "4-06",
+      "phase": "4-scenario",
+      "label": "团队管理",
+      "passed": false,
+      "elapsed_sec": 0.37741929999901913,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "5-01",
+      "phase": "5-delete",
+      "label": "删除暂存想法",
+      "passed": false,
+      "elapsed_sec": 0.34600410000712145,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "5-02",
+      "phase": "5-delete",
+      "label": "删除指定项",
+      "passed": false,
+      "elapsed_sec": 0.9101280000031693,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "回复含失败标记: AI 服务请求失败"
+    },
+    {
+      "id": "5-03",
+      "phase": "5-negative",
+      "label": "空项目校验",
+      "passed": true,
+      "elapsed_sec": 0.3369917000090936,
+      "updated_modules": [],
+      "pending_deletes": 0,
+      "reply_preview": "AI 服务请求失败（HTTP 400），请检查 API Key 与模型配置。",
+      "reason": "按预期：写入被拒绝或无有效操作"
+    }
+  ]
+}
